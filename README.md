@@ -7,7 +7,7 @@ Projeto de Pedro Henrique Alvarenga Herzog. A pasta contém o corpus limpo, o ex
 Abra o PowerShell na pasta que contém este README. Use Python 3.12 de 64 bits, Docker Desktop em execução com contêineres Linux e conexão para instalar os pacotes e baixar os modelos na primeira chamada. A inferência usa CPU no Windows, fora do Docker. Os pesos não estão no ZIP.
 
 ```powershell
-py -3.12 -m venv .venv
+python -m venv .venv
 $py = ".\.venv\Scripts\python.exe"
 & $py -m pip install -r requirements.txt
 $env:PGHOST = "127.0.0.1"
