@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-24",
+  "modelo": "intfloat/multilingual-e5-small",
+  "revisao": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "dimensoes": 384,
+  "limite": 320,
+  "sobreposicao": 40,
+  "licenca": "https://docs.python.org/pt-br/3.12/license.html",
+  "termos": "PSF License Version 2. Exemplos e receitas também sob 0BSD. Textos segmentados para recuperação.",
+  "fontes": [
+    {
+      "cap": 3,
+      "documento": "introduction",
+      "titulo": "3. Uma introdução informal ao Python",
+      "url": "https://docs.python.org/pt-br/3.12/tutorial/introduction.html",
+      "versao": "3.12.16",
+      "data": "2026-12-24",
+      "chunks": 21
+    },
+    {
+      "cap": 4,
+      "documento": "controlflow",
+      "titulo": "4. Mais ferramentas de controle de fluxo",
+      "url": "https://docs.python.org/pt-br/3.12/tutorial/controlflow.html",
+      "versao": "3.12.16",
+      "data": "2026-12-24",
+      "chunks": 43
+    },
+    {
+      "cap": 5,
+      "documento": "datastructures",
+      "titulo": "5. Estruturas de dados",
+      "url": "https://docs.python.org/pt-br/3.12/tutorial/datastructures.html",
+      "versao": "3.12.16",
+      "data": "2026-12-24",
+      "chunks": 29
+    },
+    {
+      "cap": 6,
+      "documento": "modules",
+      "titulo": "6. Módulos",
+      "url": "https://docs.python.org/pt-br/3.12/tutorial/modules.html",
+      "versao": "3.12.16",
+      "data": "2026-12-24",
+      "chunks": 29
+    },
+    {
+      "cap": 7,
+      "documento": "inputoutput",
+      "titulo": "7. Entrada e Saída",
+      "url": "https://docs.python.org/pt-br/3.12/tutorial/inputoutput.html",
+      "versao": "3.12.16",
+      "data": "2026-12-24",
+      "chunks": 24
+    },
+    {
+      "cap": 8,
+      "documento": "errors",
+      "titulo": "8. Erros e exceções",
+      "url": "https://docs.python.org/pt-br/3.12/tutorial/errors.html",
+      "versao": "3.12.16",
+      "data": "2026-12-24",
+      "chunks": 24
+    },
+    {
+      "cap": 9,
+      "documento": "classes",
+      "titulo": "9. Classes",
+      "url": "https://docs.python.org/pt-br/3.12/tutorial/classes.html",
+      "versao": "3.12.16",
+      "data": "2026-12-24",
+      "chunks": 38
+    }
+  ]
+}

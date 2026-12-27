@@ -1,0 +1,107 @@
+[
+  {
+    "q": 1,
+    "pergunta": "Como dir() lista os nomes definidos por um módulo?",
+    "categoria": "direta",
+    "esperados": [
+      "6.07.1"
+    ],
+    "justificativa": "Define a função e especifica a ordenação das strings."
+  },
+  {
+    "q": 2,
+    "pergunta": "O que acontece ao passar uma classe de exceção sem argumentos a raise?",
+    "categoria": "direta",
+    "esperados": [
+      "8.05.1"
+    ],
+    "justificativa": "Explica a instanciação implícita e mostra ValueError."
+  },
+  {
+    "q": 3,
+    "pergunta": "Como yield e next() preservam o estado de um gerador?",
+    "categoria": "direta",
+    "esperados": [
+      "9.17.1"
+    ],
+    "justificativa": "Explica a retomada no ponto salvo e os valores lembrados."
+  },
+  {
+    "q": 4,
+    "pergunta": "Em que condição a cláusula else de um laço for é executada em relação ao break?",
+    "categoria": "direta",
+    "esperados": [
+      "4.06.1",
+      "4.06.2"
+    ],
+    "justificativa": "Ambas as partes explicitam o término sem break."
+  },
+  {
+    "q": 5,
+    "pergunta": "Guardei tarefas e quero tirar sempre a última que entrou. Que operações combinam com isso?",
+    "categoria": "paráfrase",
+    "esperados": [
+      "5.03.1"
+    ],
+    "justificativa": "Expõe LIFO e o par append e pop sem índice."
+  },
+  {
+    "q": 6,
+    "pergunta": "Como atender quem chegou primeiro sem ter de deslocar todos os outros a cada saída?",
+    "categoria": "paráfrase",
+    "esperados": [
+      "5.04.1"
+    ],
+    "justificativa": "Explica o deslocamento e demonstra deque com popleft."
+  },
+  {
+    "q": 7,
+    "pergunta": "Recebi nomes repetidos e não me importo com a ordem. Como guardar uma única ocorrência de cada um?",
+    "categoria": "paráfrase",
+    "esperados": [
+      "5.09.1"
+    ],
+    "justificativa": "Define a coleção sem ordem nem duplicatas e sua aplicação."
+  },
+  {
+    "q": 8,
+    "pergunta": "Tenho duas repetições encaixadas. Como parar de imediato só a de dentro?",
+    "categoria": "paráfrase",
+    "esperados": [
+      "4.05.1"
+    ],
+    "justificativa": "Explicita que break encerra o laço mais interno."
+  },
+  {
+    "q": 9,
+    "pergunta": "No exemplo f(a, L=[]), por que f(2) imprime [1, 2] depois de f(1) e como evitar isso?",
+    "categoria": "contexto",
+    "esperados": [
+      "4.11.2"
+    ],
+    "justificativa": "Inclui as chamadas, a avaliação única e o padrão None."
+  },
+  {
+    "q": 10,
+    "pergunta": "No fibo.py do tutorial, como fazer fib(int(sys.argv[1])) rodar apenas na execução direta?",
+    "categoria": "contexto",
+    "esperados": [
+      "6.03.1"
+    ],
+    "justificativa": "Demonstra a guarda por __name__ no próprio fibo.py."
+  },
+  {
+    "q": 11,
+    "pergunta": "Como habilitar o escalonamento horizontal de pods no Kubernetes?",
+    "categoria": "fora",
+    "esperados": [],
+    "justificativa": "Orquestração fora dos capítulos."
+  },
+  {
+    "q": 12,
+    "pergunta": "Quais registros DNS configuram o recebimento de e-mail no Microsoft 365?",
+    "categoria": "fora",
+    "esperados": [],
+    "justificativa": "Configuração de correio fora do tutorial."
+  }
+]
